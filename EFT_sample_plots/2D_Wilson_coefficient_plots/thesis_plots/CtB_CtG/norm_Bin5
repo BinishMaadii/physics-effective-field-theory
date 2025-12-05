@@ -1,0 +1,10 @@
+ FCN=137.845 FROM MIGRAD    STATUS=CONVERGED     110 CALLS         111 TOTAL
+                     EDM=1.33779e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           5.28836e-05   9.10637e-05   5.23858e-07  -1.39276e+00
+   2  p1           5.10354e-04   1.04735e-03   6.02570e-06   9.61130e-02
+   3  p2           2.38899e-04   2.59004e-05   1.17628e-07   1.43349e-01
+   4  p3           3.95897e-02   3.42696e-03   1.55645e-05  -9.49076e-04
+   5  p4          -4.58962e-04   3.00195e-04   1.72704e-06  -5.77607e-02
+

@@ -1,0 +1,11 @@
+
+Processing CtG_CtW_graph.C...
+ FCN=2833.8 FROM MIGRAD    STATUS=CONVERGED     119 CALLS         120 TOTAL
+                     EDM=4.25201e-20    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           9.05190e-03   2.60237e-04   6.37624e-06  -1.06979e-06
+   2  p1           1.04208e-03   5.84264e-05   1.44405e-06   7.87278e-07
+   3  p2           2.59031e-02   7.77493e-04   1.65891e-05   2.05593e-07
+   4  p3           1.39619e-03   3.83908e-05   8.35733e-07   4.08097e-06
+   5  p4          -5.34881e-03   2.08684e-04   5.09145e-06   0.00000e+00

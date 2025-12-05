@@ -1,0 +1,12 @@
+
+Processing CtB_CtG_graph.C...
+ph_pt_410382 bin value0.0644611  bins =   10
+ FCN=97380.7 FROM MIGRAD    STATUS=CONVERGED     123 CALLS         124 TOTAL
+                     EDM=3.45516e-19    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           6.69284e-05   3.01362e-05   4.50384e-06  -3.23100e-06
+   2  p1           9.29509e-03   3.44570e-04   5.12875e-05   7.09330e-07
+   3  p2           7.12484e-04   1.14642e-05   9.94645e-07   3.65757e-05
+   4  p3           1.19869e-01   1.51269e-03   1.30277e-04  -2.79250e-07
+   5  p4          -1.22200e-05   8.39951e-05   1.25561e-05   1.15895e-06

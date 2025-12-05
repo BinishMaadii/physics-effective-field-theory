@@ -1,0 +1,46 @@
+
+ -----------------------------------------------------
+ Summary
+ -----------------------------------------------------
+
+ Model summary
+ =============
+ Model: BCMVCombination_EFT
+ Number of parameters: 1
+ List of Parameters and ranges:
+  (0) Parameter "CtB": [-4, 6]
+
+ Results of the optimization
+ ===========================
+ Optimization algorithm used: Empty
+ Log of the maximum posterior: 0.0100196
+ List of parameters and global mode:
+  (0) Parameter "CtB": 0.258333 +- inf
+
+ Results of the marginalization
+ ==============================
+ Marginalization algorithm used: Grid
+ List of parameters and properties of the marginalized
+ distributions:
+  (0) Parameter "CtB":
+      Mean +- sqrt(V):                0.2583 +- 0.6562
+      Median +- central 68% interval: 0.2602 +  0.6553 - 0.6593
+      (Marginalized) mode:            0.2583
+       5% quantile:                   -0.8252
+      10% quantile:                   -0.588
+      16% quantile:                   -0.3991
+      84% quantile:                   0.943
+      90% quantile:                   1.102
+      95% quantile:                   1.335
+      Smallest interval(s) containing at least 68% and local mode(s):
+       (-0.4, 0.9333) (local mode at 0.2583 with rel. height 1; rel. area 0.6807)
+
+ -----------------------------------------------------
+ Notation:
+ Mean        : mean value of the marg. pdf
+ Median      : median of the marg. pdf
+ Marg. mode  : most probable value of the marg. pdf
+ V           : Variance of the marg. pdf
+ Quantiles   : most commonly used quantiles
+ -----------------------------------------------------
+

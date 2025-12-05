@@ -1,0 +1,27 @@
+
+Processing CtB_CtG_graph.C...
+ph_pt_410382 bin value0.0380275  bins =   10
+ph_pt_CtB_p_CtG_p_CtW_0->GetBinContent(1)  = 0.0291862
+ph_pt_CtB_p2_CtG_0_CtW_0->GetBinContent(1)  = 0.0648023
+ph_pt_CtB_n1_CtG_0_CtW_0->GetBinContent(1)  = 0.0638381
+ph_pt_CtB_0_CtG_n1_CtW_0->GetBinContent(1)  = 0.057833
+ph_pt_CtB_0_CtG_n2_CtW_0->GetBinContent(1)  = 0.0607101
+ph_pt_CtB_0_CtG_p2_CtW_0->GetBinContent(1)  = 0.0688491
+ph_pt_CtB_n_CtG_n_CtW_0->GetBinContent(1)  = 0.0230235
+ph_pt_CtB_p_CtG_n_CtW_0->GetBinContent(1)  = 0.0234593
+ph_pt_CtB_p1_CtG_0_CtW_0->GetBinContent(1)  = 0.0668679
+ph_pt_CtB_0_CtG_p1_CtW_0->GetBinContent(1)  = 0.0720401
+ph_pt_CtB_n2_CtG_0_CtW_p->GetBinContent(1)  = 0.0636717
+ph_pt_CtB_n_CtG_p_CtW_0->GetBinContent(1)  = 0.0289983
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =  0.000283916
+NDf                       =            7
+Edm                       =  1.28588e-06
+NCalls                    =           78
+p0                        =  0.000443315   +/-   0.000681457 
+p1                        =  0.000148743   +/-   0.00764869  
+p2                        = -0.000253234   +/-   0.000170555 
+p3                        =    -0.034043   +/-   0.0225558   
+p4                        =  -0.00251871   +/-   0.00232999  
